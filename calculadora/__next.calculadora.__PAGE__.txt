@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/recova-ai/_next/static/chunks/3kd0gwfm-w7nu.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/recova-ai/_next/static/chunks/3f3h0510uz876.js"
+b:"/recova-ai/_next/static/chunks/1_rycxfahzif_.js"
+c:"/recova-ai/_next/static/chunks/3tyzq0d1to7f6.js"
+d:"/recova-ai/_next/static/chunks/0z1slrgh17hj8.js"
+e:"/recova-ai/_next/static/chunks/0bwnmqlczh4q0.js"
+f:"/recova-ai/_next/static/chunks/43ej0o2yt-pof.js"
+10:I[36379,["$a","$b","$c","$d","$e","$f"],"Calculator"]
+11:I[22016,["$a","$b","$c","$d","$e","$f"],""]
+12:I[5014,["$a","$b","$c","$d","$e","$f"],"default"]
+13:I[97367,["$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"pb-20 pt-10 md:pt-16","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"kicker mb-4 text-brand","children":"Calculadora"}],["$","h1",null,{"className":"h2 max-w-3xl","children":"¿Cuánto podrías estar dejando de facturar?"}],["$","p",null,{"className":"lead mt-4 max-w-2xl text-muted","children":"Completá con tus números. El resultado es una estimación y no una garantía."}],["$","div",null,{"className":"mt-10","children":["$","$L10",null,{}]}]]}]}],["$","section",null,{"className":"on-dark bg-deep py-20 text-white md:py-28","children":["$","div",null,{"className":"wrap grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end","children":[["$","h2",null,{"className":"h2","children":"Mirá cuánto hay en tu base antes de salir a buscar más clientes."}],["$","div",null,{"children":[["$","p",null,{"className":"lead text-white/70","children":"Agendá una demo. Revisamos tu proceso comercial y te decimos con honestidad si un piloto tiene sentido."}],["$","div",null,{"className":"mt-7 flex flex-wrap gap-3","children":[["$","$L11",null,{"href":"/solicitar-demo","className":"group inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold transition-colors bg-lilac text-deep hover:bg-white ","children":["Solicitar una demo",["$","$L12",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"h-4 w-4 transition-transform group-hover:translate-x-1","aria-hidden":true}]]}],["$","$L11",null,{"href":"/demo","className":"group inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold transition-colors border border-white/30 text-white hover:border-white hover:bg-white/10 ","children":["Probar la demo interactiva",false]}]]}]]}]]}]}]],[["$","script","script-0",{"src":"/recova-ai/_next/static/chunks/43ej0o2yt-pof.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+1:[["children",{"s":"calculadora","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1d1142"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Calculadora de ingresos recuperables · RECOVA AI"}],["$","meta","1",{"name":"description","content":"Estimá ventas, facturación y ganancia bruta recuperable en pesos o dólares."}],["$","meta","2",{"name":"application-name","content":"RECOVA AI"}],["$","link","3",{"rel":"canonical","href":"https://nicolasperaltamgt-cmd.github.io/recova-ai/calculadora/"}],["$","meta","4",{"property":"og:title","content":"Calculadora de ingresos recuperables · RECOVA AI"}],["$","meta","5",{"property":"og:description","content":"Estimá ventas, facturación y ganancia bruta recuperable en pesos o dólares."}],["$","meta","6",{"property":"og:site_name","content":"RECOVA AI"}],["$","meta","7",{"property":"og:locale","content":"es_AR"}],["$","meta","8",{"property":"og:image","content":"https://nicolasperaltamgt-cmd.github.io/recova-ai/opengraph-image?56b0afd6f5e05796"}],["$","meta","9",{"property":"og:image:type","content":"image/png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"RECOVA AI — Recuperá las ventas que creías perdidas"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Calculadora de ingresos recuperables · RECOVA AI"}],["$","meta","16",{"name":"twitter:description","content":"Estimá ventas, facturación y ganancia bruta recuperable en pesos o dólares."}],["$","meta","17",{"name":"twitter:image","content":"https://nicolasperaltamgt-cmd.github.io/recova-ai/opengraph-image?56b0afd6f5e05796"}],["$","meta","18",{"name":"twitter:image:alt","content":"RECOVA AI — Recuperá las ventas que creías perdidas"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/recova-ai/icon.svg?icon.3y3sow5d50_u8.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"8OiE0jrLxJCapYXFVhLUx"}
+15:null
+1d:true
+8:300
+8:C
+6:"$undefined"
+1c:"$undefined"
+16:"$undefined"
