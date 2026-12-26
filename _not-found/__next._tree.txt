@@ -1,4 +1,4 @@
-:HL["/recova-ai/_next/static/chunks/3ikhndzxnk4bf.css","style"]
+:HL["/recova-ai/_next/static/chunks/1lp38hv6bwabe.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"8OiE0jrLxJCapYXFVhLUx","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"qXJqDXYRcXTMMob1Oz29_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
